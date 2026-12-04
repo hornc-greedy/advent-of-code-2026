@@ -7,5 +7,6 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026)
 | 1 | [Day 1](https://adventofcode.com/2026/day/1) | [day01.rs](rust/src/bin/day01.rs) | Rust |
 | 2 | [Day 2](https://adventofcode.com/2026/day/2) | [day02.rs](rust/src/bin/day02.rs) | Rust |
 | 3 | [Day 3](https://adventofcode.com/2026/day/3) | [day03/main.go](go/cmd/day03/main.go) | Go |
+| 4 | [Day 4](https://adventofcode.com/2026/day/4) | [Day04.hs](haskell/app/Day04.hs) | Haskell |
 
 Puzzle inputs are not included, as the [Advent of Code FAQ](https://adventofcode.com/2026/about) asks

@@ -1,0 +1,13 @@
+cabal-version: 3.0
+name:          AdventOfCode
+version:       0.1.0
+
+common shared
+    default-language: GHC2021
+    ghc-options:      -Wall
+    build-depends:    base
+
+executable day04
+    import:         shared
+    hs-source-dirs: app
+    main-is:        Day04.hs
