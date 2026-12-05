@@ -1,3 +1,4 @@
 /inputs
 /rust/target
 /haskell/dist-newstyle
+/python/__pycache__
