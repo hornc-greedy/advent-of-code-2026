@@ -10,5 +10,6 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026)
 | 4 | [Day 4](https://adventofcode.com/2026/day/4) | [Day04.hs](haskell/app/Day04.hs) | Haskell |
 | 5 | [Day 5](https://adventofcode.com/2026/day/5) | [day05.py](python/day05.py) | Python |
 | 6 | [Day 6](https://adventofcode.com/2026/day/6) | [day06.py](python/day06.py) | Python |
+| 7 | [Day 7](https://adventofcode.com/2026/day/7) | [Day07.hs](haskell/app/Day07.hs) | Haskell |
 
 Puzzle inputs are not included, as the [Advent of Code FAQ](https://adventofcode.com/2026/about) asks

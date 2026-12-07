@@ -11,3 +11,8 @@ executable day04
     import:         shared
     hs-source-dirs: app
     main-is:        Day04.hs
+
+executable day07
+    import:         shared
+    hs-source-dirs: app
+    main-is:        Day07.hs
